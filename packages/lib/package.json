@@ -25,7 +25,7 @@
     "rrule": "^2.7.1",
     "tsdav": "2.0.3",
     "tslog": "^3.2.1",
-    "uuid": "^8.3.2"
+    "uuid": "^14.0.0"
   },
   "devDependencies": {
     "@calcom/tsconfig": "*",
